@@ -6,7 +6,7 @@
 //   print("never flat");
 // }
 
-//code perbaikan dari yang atas
+// code perbaikan dari yang atas
 // Future<void> main() async {
 //   print("Life");
 //   await Future.delayed(Duration(seconds: 2), () => print("is"));

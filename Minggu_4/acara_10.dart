@@ -15,7 +15,6 @@
 
 //   double get Luas => 3.14 * _jariJari * _jariJari;
   
-
 //   set jariJari(double value) {
 //     if (value > 0) {
 //       _jariJari = value - 1;

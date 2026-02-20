@@ -13,12 +13,14 @@
 // }
 
 // munculkanAngka(){
+//   print("tes");
 //   return 2;
 // }
 
 // Function Dengan Parameter
 // void main(){
-//   print(KalikanDua(6));
+//   var angka1 = 6;
+//   print(KalikanDua(angka1));
 // }
 
 // KalikanDua(int angka){
@@ -44,58 +46,59 @@
 // }
 
 // Project terintegrasi Function
-import 'dart:io';
 
-double tambah(double a, double b) {
-  return a + b;
-}
+// import 'dart:io';
 
-double kurang(double a, double b) {
-  return a - b;
-}
+// double tambah(double a, double b) {
+//   return a + b;
+// }
 
-double kali(double a, double b) {
-  return a * b;
-}
+// double kurang(double a, double b) {
+//   return a - b;
+// }
 
-double bagi(double a, double b) {
-  if (b == 0) {
-    throw Exception("Tidak bisa dibagi dengan nol!");
-  }
-  return a / b;
-}
+// double kali(double a, double b) {
+//   return a * b;
+// }
 
-void main() {
-  print("=== KALKULATOR SEDERHANA ===");
+// double bagi(double a, double b) {
+//   if (b == 0) {
+//     throw Exception("Tidak bisa dibagi dengan nol!");
+//   }
+//   return a / b;
+// }
 
-  stdout.write("Masukkan angka pertama: ");
-  double a = double.parse(stdin.readLineSync()!);
+// void main() {
+//   print("=== KALKULATOR SEDERHANA ===");
 
-  stdout.write("Masukkan operator (+, -, *, /): ");
-  String op = stdin.readLineSync()!;
+//   stdout.write("Masukkan angka pertama: ");
+//   double a = double.parse(stdin.readLineSync()!);
 
-  stdout.write("Masukkan angka kedua: ");
-  double b = double.parse(stdin.readLineSync()!);
+//   stdout.write("Masukkan operator (+, -, *, /): ");
+//   String op = stdin.readLineSync()!;
 
-  try {
-    double hasil;
+//   stdout.write("Masukkan angka kedua: ");
+//   double b = double.parse(stdin.readLineSync()!);
 
-    if (op == "+") {
-      hasil = tambah(a, b);
-    } else if (op == "-") {
-      hasil = kurang(a, b);
-    } else if (op == "*") {
-      hasil = kali(a, b);
-    } else if (op == "/") {
-      hasil = bagi(a, b);
-    } else {
-      print("Operator tidak valid!");
-      return;
-    }
+//   try {
+//     double hasil;
 
-    print("Hasil: $hasil");
+//     if (op == "+") {
+//       hasil = tambah(a, b);
+//     } else if (op == "-") {
+//       hasil = kurang(a, b);
+//     } else if (op == "*") {
+//       hasil = kali(a, b);
+//     } else if (op == "/") {
+//       hasil = bagi(a, b);
+//     } else {
+//       print("Operator tidak valid!");
+//       return;
+//     }
 
-  } catch (e) {
-    print("Terjadi kesalahan: $e");
-  }
-}
+//     print("Hasil: $hasil");
+
+//   } catch (e) {
+//     print("Terjadi kesalahan: $e");
+//   }
+// }
